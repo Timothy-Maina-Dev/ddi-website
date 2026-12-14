@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { EventDetail } from "@/components/sections/EventDetail";
 import { ContactInvite } from "@/components/sections/ContactInvite";
 import { ImageSlot } from "@/components/ui/ImageSlot";
 import { TextSlot } from "@/components/ui/TextSlot";
+import { events } from "@/content/events";
 import { projects } from "@/content/projects";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -14,11 +16,18 @@ const find = async (params: Props["params"]) => {
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const event = events.find((e) => e.slug === slug);
+  if (event) return { title: event.title, description: `${event.kind}: ${event.subtitle} ${event.when}.` };
   const { title, summary } = await find(params);
   return { title, description: summary };
 }
 
 export default async function ProjectPage({ params }: Props) {
+  const { slug } = await params;
+  const event = events.find((e) => e.slug === slug);
+  if (event) return <EventDetail event={event} />;
+
   const p = await find(params);
   const lists = [
     { title: "Objectives", items: p.objectives, need: "three to five objectives" },

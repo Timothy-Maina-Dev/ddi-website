@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ContactInvite } from "@/components/sections/ContactInvite";
+import { EventCard } from "@/components/ui/EventCard";
 import { ImageSlot } from "@/components/ui/ImageSlot";
 import { PersonCard } from "@/components/ui/PersonCard";
 import { TextSlot } from "@/components/ui/TextSlot";
 import { site } from "@/config/site";
 import { mission, vision } from "@/content/about";
 import { board, diplomates } from "@/content/people";
+import { events } from "@/content/events";
 import { projects } from "@/content/projects";
 import { services } from "@/content/services";
 
@@ -104,13 +106,13 @@ export default function Home() {
       <section className="section bg-paper">
         <div className="wrap">
           <h2 className="h2">Featured projects</h2>
-          <ul className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-5">
+          <ul className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-2">
             {projects.map((p, i) => (
-              <li key={p.slug} className={i === 0 || i === 3 ? "md:col-span-3" : "md:col-span-2"}>
+              <li key={p.slug} className={i === 0 ? "md:col-span-2" : ""}>
                 <Link href={`/projects/${p.slug}`} className="group block">
                   <ImageSlot
                     id={`project-${p.slug}`}
-                    sizes="(min-width: 768px) 60vw, 100vw"
+                    sizes={i === 0 ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
                     className="aspect-[4/3] md:aspect-auto md:h-80 lg:h-96"
                   />
                   <h3 className="h3 mt-5 decoration-gold decoration-2 underline-offset-4 group-hover:underline">{p.title}</h3>
@@ -155,11 +157,8 @@ export default function Home() {
               <TextSlot className="mt-5" need="headline, date and two-line summary of the lead story" />
             </article>
             <div className="grid content-start gap-8">
-              {[1, 2].map((n) => (
-                <article key={n} className="grid grid-cols-[2fr_3fr] items-start gap-5">
-                  <ImageSlot id={`event-${n}`} sizes="(min-width: 1024px) 18vw, 40vw" />
-                  <TextSlot need={`name, date and venue of upcoming event ${n}`} />
-                </article>
+              {events.map((e) => (
+                <EventCard key={e.slug} event={e} compact />
               ))}
               <Link href="/news" className="text-link justify-self-start">
                 All news and events
