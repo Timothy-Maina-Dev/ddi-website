@@ -12,7 +12,7 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `home-hero.jpg` | Welcoming photo of people in dialogue | 1600 x 1600 |  |
 | `home-hero-2.jpg` | Close-up of someone speaking or listening | 1000 x 1000 |  |
 | `home-hero-3.jpg` | Community or outdoor activity | 1000 x 1000 |  |
-| `home-about.jpg` | The institute's team or a session in progress | 1600 x 1200 |  |
+| `home-about.jpg` | The institute's team or a session in progress | 1600 x 1200 | Yes |
 | `home-services.jpg` | A facilitator leading a group | 1200 x 1500 |  |
 | `home-strip-1.jpg` | A speaker | 1000 x 1250 |  |
 | `home-strip-2.jpg` | A group circle | 1000 x 1250 |  |
@@ -74,11 +74,6 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `project-leadership-development-2.jpg` | Participants: Leadership and Personal Development | 1600 x 1200 |  |
 | `project-leadership-development-3.jpg` | Location or setting: Leadership and Personal Development | 1600 x 1200 |  |
 | `project-leadership-development-4.jpg` | Outcome or group photo: Leadership and Personal Development | 1600 x 1200 |  |
-| `project-conquer-the-mountain.jpg` | Cover photo: Conquer the Mountain | 1600 x 1000 |  |
-| `project-conquer-the-mountain-1.jpg` | Activity in progress: Conquer the Mountain | 1600 x 1200 |  |
-| `project-conquer-the-mountain-2.jpg` | Participants: Conquer the Mountain | 1600 x 1200 |  |
-| `project-conquer-the-mountain-3.jpg` | Location or setting: Conquer the Mountain | 1600 x 1200 |  |
-| `project-conquer-the-mountain-4.jpg` | Outcome or group photo: Conquer the Mountain | 1600 x 1200 |  |
 | `project-youth-empowerment.jpg` | Cover photo: Youth and Community Empowerment | 1600 x 1000 |  |
 | `project-youth-empowerment-1.jpg` | Activity in progress: Youth and Community Empowerment | 1600 x 1200 |  |
 | `project-youth-empowerment-2.jpg` | Participants: Youth and Community Empowerment | 1600 x 1200 |  |
@@ -105,8 +100,14 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `news-1.jpg` | Photo for news story 1 | 1500 x 1000 |  |
 | `news-2.jpg` | Photo for news story 2 | 1500 x 1000 |  |
 | `news-3.jpg` | Photo for news story 3 | 1500 x 1000 |  |
-| `event-1.jpg` | Photo or poster for event 1 | 1200 x 1200 |  |
-| `event-2.jpg` | Photo or poster for event 2 | 1200 x 1200 |  |
+| `event-1.jpg` | Photo or poster for upcoming event 1 | 1200 x 1200 |  |
+| `event-2.jpg` | Photo or poster for upcoming event 2 | 1200 x 1200 |  |
+| `event-sleeping-warriors.jpg` | Poster: Sleeping Warriors | 717 x 1080 | Yes |
+| `event-sleeping-warriors-1.jpg` | People taking part: Sleeping Warriors | 1600 x 1200 |  |
+| `event-sleeping-warriors-2.jpg` | The room, screen or facilitator: Sleeping Warriors | 1600 x 1200 |  |
+| `event-humor-awareness.jpg` | Poster: Humor as a Path to Awareness | 1054 x 1492 | Yes |
+| `event-humor-awareness-1.jpg` | People taking part: Humor as a Path to Awareness | 1600 x 1200 |  |
+| `event-humor-awareness-2.jpg` | The room, screen or facilitator: Humor as a Path to Awareness | 1600 x 1200 |  |
 
 ## Resources
 
@@ -128,7 +129,7 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `gallery-04.jpg` | Training workshop | 1600 x 1200 |  |
 | `gallery-05.jpg` | Youth activity | 1600 x 1200 |  |
 | `gallery-06.jpg` | Facilitator at work | 1600 x 2000 |  |
-| `gallery-07.jpg` | Group photo after a session | 1600 x 1600 |  |
+| `gallery-07.jpg` | Group photo after a session | 1600 x 1600 | Yes |
 | `gallery-08.jpg` | Nature and landscape from a retreat | 1600 x 1200 |  |
 | `gallery-09.jpg` | People in conversation | 1600 x 1200 |  |
 | `gallery-10.jpg` | Diploma programme in class | 1600 x 2000 |  |

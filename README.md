@@ -31,6 +31,7 @@ To add a new photo space, add it to `content/images.ts` and use `<ImageSlot id="
 |---|---|
 | Names, board roles, biographies | `content/people.ts` |
 | Projects | `content/projects.ts` |
+| Forums, classes and other events | `content/events.ts` (moves to "Past events" by itself after the date) |
 | Services | `content/services.ts` |
 | Vision, mission, values | `content/about.ts` |
 | Contact details, social links, menu | `config/site.ts` |
@@ -41,7 +42,7 @@ Dashed "To be supplied" boxes mark missing wording. Those backed by a content fi
 ## To confirm with the client
 
 - Board: the plan lists both a Chairman (Smith Mboya) and a Chairlady (Daisy Nduku).
-- Timothy Mwangi was added to the diplomates. The board table says Timothy Maina. Same person, or two people?
+- Timothy Mwangi was added to the diplomates. The board table and the Humor class poster say Timothy Maina. Same person, or two people?
 - Patricia Mwangangi's board title is given as "IT Department".
 - Spellings: Jenifer Mwikali, Emanuel Karisa Baya.
 - Projects and services are marked in the plan as proposals.

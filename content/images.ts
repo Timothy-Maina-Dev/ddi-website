@@ -3,6 +3,7 @@
  * drop `home-hero.jpg` into public/images and it replaces the placeholder called "home-hero".
  * Run `npm run images` (or restart dev) to pick up new files. Full list: docs/PHOTO-LIST.md
  */
+import { events } from "./events.ts";
 import { people } from "./people.ts";
 import { projects } from "./projects.ts";
 import { services } from "./services.ts";
@@ -26,6 +27,8 @@ const slot = (page: string, brief: string, width: number, height: number, alt?: 
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
 
+const groupPhotoAlt = "Group photo of smiling participants, standing and sitting together in a meeting room";
+
 const galleryBriefs = [
   "Community dialogue session",
   "Participants listening in a circle",
@@ -45,7 +48,7 @@ export const imageSlots: Record<string, Slot> = {
   "home-hero": slot("Home", "Welcoming photo of people in dialogue", 1600, 1600),
   "home-hero-2": slot("Home", "Close-up of someone speaking or listening", 1000, 1000),
   "home-hero-3": slot("Home", "Community or outdoor activity", 1000, 1000),
-  "home-about": slot("Home", "The institute's team or a session in progress", 1600, 1200),
+  "home-about": slot("Home", "The institute's team or a session in progress", 1600, 1200, groupPhotoAlt),
   "home-services": slot("Home", "A facilitator leading a group", 1200, 1500),
   ...Object.fromEntries(
     ["A speaker", "A group circle", "Outdoors together", "Hands or detail shot", "Smiling participants"].map((b, i) => [
@@ -83,7 +86,16 @@ export const imageSlots: Record<string, Slot> = {
 
   "news-feature": slot("News & Events", "Main photo for the lead story", 1600, 1000),
   ...Object.fromEntries(range(3).map((n) => [`news-${n}`, slot("News & Events", `Photo for news story ${n}`, 1500, 1000)])),
-  ...Object.fromEntries(range(2).map((n) => [`event-${n}`, slot("News & Events", `Photo or poster for event ${n}`, 1200, 1200)])),
+  ...Object.fromEntries(range(2).map((n) => [`event-${n}`, slot("News & Events", `Photo or poster for upcoming event ${n}`, 1200, 1200)])),
+  ...Object.fromEntries(
+    events.flatMap((e) => [
+      [`event-${e.slug}`, slot("News & Events", `Poster: ${e.title}`, e.poster.width, e.poster.height, e.poster.alt)],
+      ...["People taking part", "The room, screen or facilitator"].map((b, i) => [
+        `event-${e.slug}-${i + 1}`,
+        slot("News & Events", `${b}: ${e.title}`, 1600, 1200),
+      ]),
+    ]),
+  ),
 
   "resources-hero": slot("Resources", "Someone reading or studying, or training materials", 1600, 1200),
   ...Object.fromEntries(range(4).map((n) => [`resource-${n}`, slot("Resources", `Cover of publication ${n}`, 900, 1200)])),
@@ -91,7 +103,7 @@ export const imageSlots: Record<string, Slot> = {
   ...Object.fromEntries(
     galleryBriefs.map((b, i) => [
       `gallery-${String(i + 1).padStart(2, "0")}`,
-      slot("Gallery", b, 1600, [1200, 2000, 1600, 1200][i % 4] ?? 1200),
+      slot("Gallery", b, 1600, [1200, 2000, 1600, 1200][i % 4] ?? 1200, b === "Group photo after a session" ? groupPhotoAlt : undefined),
     ]),
   ),
   ...Object.fromEntries(range(2).map((n) => [`video-${n}`, slot("Gallery", `Still image for video ${n}`, 1600, 900)])),
