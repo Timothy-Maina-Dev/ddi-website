@@ -47,9 +47,12 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap pb-8 text-base">
-        <p className="border-t border-cream/20 pt-6">
-          &copy; {new Date().getFullYear()} {site.name}. {site.slogan}
-        </p>
+        <div className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-cream/20 pt-6">
+          <p>
+            &copy; {new Date().getFullYear()} {site.name}. {site.slogan}
+          </p>
+          <p>Built by Timothy Maina</p>
+        </div>
       </div>
     </footer>
   );

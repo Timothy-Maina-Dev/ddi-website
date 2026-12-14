@@ -9,16 +9,40 @@ export type SiteEvent = {
   when: string;
   time: string;
   venue: string;
-  cost: string;
+  cost?: string;
   registration?: string;
   host?: string;
-  facilitator?: { name: string; boardSlug: string };
+  /** `boardSlug` links the name to the Board page */
+  facilitators?: { name: string; boardSlug?: string }[];
   description: string[];
   poster: { width: number; height: number; alt: string };
 };
 
 /** Newest first. Shown on Home, Our Projects and News & Events, each with its own page under /projects. */
 export const events: SiteEvent[] = [
+  {
+    slug: "dreamers-path",
+    title: "Fulfilling Dreamer's Path",
+    subtitle: "The core of our cultural authenticity and freedom",
+    kind: "Two-day event",
+    start: "2026-11-21T10:00:00+03:00",
+    end: "2026-11-22T17:00:00+03:00",
+    when: "Saturday 21 and Sunday 22 November 2026",
+    time: "10:00 AM to 5:00 PM",
+    venue: "Four Points by Sheraton",
+    facilitators: [
+      // Spelled as on the poster
+      { name: "Ruth Weyermarn" },
+      { name: "Smith Mboya", boardSlug: "smith-mboya" },
+      { name: "Daisy Nduku", boardSlug: "daisy-nduku" },
+    ],
+    description: [],
+    poster: {
+      width: 862,
+      height: 1280,
+      alt: "Fulfilling Dreamer's Path poster: stone steps lead through wild flowers towards a bright sunrise over green hills",
+    },
+  },
   {
     slug: "sleeping-warriors",
     title: "Sleeping Warriors",
@@ -51,7 +75,7 @@ export const events: SiteEvent[] = [
     venue: "Zoom",
     cost: "International: 20 euros. Kenya: any amount from KSh 100",
     registration: "Scholarships available",
-    facilitator: { name: "Timothy Maina", boardSlug: "timothy-maina" },
+    facilitators: [{ name: "Timothy Maina", boardSlug: "timothy-maina" }],
     description: [
       "Introducing our first online class, Humor as a Path to Awareness.",
       "Deepening awareness through humor, and how humor opens the door to altered states.",
