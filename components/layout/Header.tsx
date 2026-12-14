@@ -28,8 +28,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-green/15 bg-cream">
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-6">
-        <Link href="/" aria-label={`${site.name}, home`} className="shrink-0" onClick={() => setOpen(false)}>
-          <Image src="/brand/ddi-logo.png" alt="" width={800} height={264} sizes="160px" preload className="h-12 w-auto" />
+        <Link href="/" aria-label={`${site.shortName}, home`} className="shrink-0" onClick={() => setOpen(false)}>
+          <Image src="/brand/ddi-kenya-logo.png" alt="" width={955} height={261} sizes="180px" preload className="h-10 w-auto min-[360px]:h-12" />
         </Link>
 
         <nav aria-label="Main" className="hidden xl:block">

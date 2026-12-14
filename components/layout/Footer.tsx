@@ -9,7 +9,7 @@ export function Footer() {
       <div className="chevrons" aria-hidden />
       <div className="wrap grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_1.5fr_1fr]">
         <div>
-          <Image src="/brand/ddi-logo-reversed.png" alt={site.name} width={800} height={240} sizes="240px" className="h-auto w-56" />
+          <Image src="/brand/ddi-kenya-logo-reversed.png" alt={site.name} width={1048} height={248} sizes="280px" className="h-auto w-68" />
           <p className="mt-6 max-w-[42ch]">{site.description}</p>
         </div>
 

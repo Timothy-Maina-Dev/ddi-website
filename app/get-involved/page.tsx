@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 const ways = [
   { id: "participate", title: "Participate", text: "Take part in a dialogue, workshop or seminar.", need: "which sessions are open and how to sign up" },
-  { id: "volunteer", title: "Volunteer", text: "Give your time and skills to the institute's work.", need: "volunteer roles and time needed" },
+  { id: "volunteer", title: "Volunteer", text: "Give your time and skills to DDI Kenya's work.", need: "volunteer roles and time needed" },
   { id: "collaborate", title: "Collaborate", text: "Plan a project or programme with us.", need: "the kinds of collaboration you want" },
   { id: "join", title: "Join an activity", text: "Come along to a community or outdoor activity.", need: "regular activities, places and dates" },
 ];

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Diplomates() {
   return (
     <>
-      <PageHeader title="Our diplomates" intro="Meet the people who have undertaken the institute's diploma programme." image="diplomates-hero" />
+      <PageHeader title="Our diplomates" intro="Meet the people who have undertaken the DDI Kenya diploma programme." image="diplomates-hero" />
       <section className="section wrap">
         <h2 className="sr-only">Profiles</h2>
         <ul className="grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-3 lg:gap-x-8">

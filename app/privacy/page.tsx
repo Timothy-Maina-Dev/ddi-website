@@ -26,7 +26,7 @@ export default function Privacy() {
 
       <h2 className="h3 mt-8">Where it goes</h2>
       <p className="mt-3">
-        Messages are delivered to the institute&apos;s inbox by an email delivery service. The website itself does not keep a database of
+        Messages are delivered to DDI Kenya&apos;s inbox by an email delivery service. The website itself does not keep a database of
         messages.
       </p>
 
@@ -34,7 +34,7 @@ export default function Privacy() {
       <p className="mt-3">This website does not set advertising or analytics cookies.</p>
 
       <h2 className="h3 mt-8">How long we keep messages</h2>
-      <TextSlot className="mt-3" need="how long enquiries stay in the institute's inbox" />
+      <TextSlot className="mt-3" need="how long enquiries stay in DDI Kenya's inbox" />
 
       <h2 className="h3 mt-8">Your choices</h2>
       <p className="mt-3">You can ask to see, correct or delete the personal information you have sent us.</p>

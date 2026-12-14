@@ -13,9 +13,9 @@ const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-body", displ
 export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(env.siteUrl),
-    title: { default: `${site.name} | ${site.slogan}`, template: `%s | ${site.shortName}` },
+    title: { default: `${site.shortName} | ${site.name}`, template: `%s | ${site.shortName}` },
     description: site.description,
-    openGraph: { siteName: site.name, locale: "en_KE", type: "website" },
+    openGraph: { siteName: site.shortName, locale: "en_KE", type: "website" },
     twitter: { card: "summary_large_image" },
     robots: env.siteLive ? undefined : { index: false, follow: false },
   };

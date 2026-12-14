@@ -29,7 +29,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/about" className="btn btn--green">
-              About the institute
+              About DDI Kenya
             </Link>
             <Link href="/projects" className="btn btn--line">
               See our projects
@@ -55,7 +55,7 @@ export default function Home() {
         <div className="wrap grid items-center gap-10 md:grid-cols-2 lg:gap-20">
           <ImageSlot id="home-about" sizes="(min-width: 768px) 50vw, 100vw" />
           <div>
-            <h2 className="h2">About the institute</h2>
+            <h2 className="h2">About DDI Kenya</h2>
             <p className="mt-5">
               At Deep Democracy Institute Kenya, we believe that every voice matters. We create spaces where individuals, communities and
               organisations can engage in meaningful dialogue, explore differences, build relationships and discover new possibilities for
@@ -128,7 +128,7 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <h2 className="h2">Meet our team</h2>
-          <p className="lead mt-4">The people who lead the institute, and the diplomates who have taken part in its diploma programme.</p>
+          <p className="lead mt-4">The people who lead DDI Kenya, and the diplomates who have taken part in its diploma programme.</p>
           <ul className="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3">
             {[...officers, ...featuredDiplomates].map((p) => (
               <li key={p.slug}>

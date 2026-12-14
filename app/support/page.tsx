@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Support() {
   return (
     <>
-      <PageHeader title="Donate and support" intro="How individuals and organisations can support the institute." image="support-hero" side />
+      <PageHeader title="Donate and support" intro="How individuals and organisations can support DDI Kenya." image="support-hero" side />
       <section className="section bg-paper">
         <div className="wrap grid gap-12 md:grid-cols-2 lg:gap-20">
           <div>
@@ -33,7 +33,7 @@ export default function Support() {
           <ImageSlot id="support-impact-2" sizes="(min-width: 640px) 50vw, 100vw" />
         </div>
       </section>
-      <ContactInvite title="Talk to us about supporting the institute" text="We are happy to answer questions before you decide." />
+      <ContactInvite title="Talk to us about supporting DDI Kenya" text="We are happy to answer questions before you decide." />
     </>
   );
 }

@@ -12,7 +12,7 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `home-hero.jpg` | Welcoming photo of people in dialogue | 1600 x 1600 |  |
 | `home-hero-2.jpg` | Close-up of someone speaking or listening | 1000 x 1000 |  |
 | `home-hero-3.jpg` | Community or outdoor activity | 1000 x 1000 |  |
-| `home-about.jpg` | The institute's team or a session in progress | 1600 x 1200 | Yes |
+| `home-about.jpg` | The DDI Kenya team or a session in progress | 1600 x 1200 | Yes |
 | `home-services.jpg` | A facilitator leading a group | 1200 x 1500 |  |
 | `home-strip-1.jpg` | A speaker | 1000 x 1250 |  |
 | `home-strip-2.jpg` | A group circle | 1000 x 1250 |  |
@@ -24,7 +24,7 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 
 | File name | What it shows | Size | Supplied |
 |---|---|---|---|
-| `about-hero.jpg` | Wide photo of the whole institute community | 2400 x 1200 |  |
+| `about-hero.jpg` | Wide photo of the whole DDI Kenya community | 2400 x 1200 |  |
 | `about-who.jpg` | The team together | 1200 x 1500 |  |
 | `about-history-1.jpg` | Early days or founding moment | 1600 x 1200 |  |
 | `about-history-2.jpg` | An early workshop or event | 1200 x 1200 |  |
@@ -176,6 +176,6 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 
 | File name | What it shows | Size | Supplied |
 |---|---|---|---|
-| `support-hero.jpg` | People who benefit from the institute's work | 1200 x 1500 |  |
+| `support-hero.jpg` | People who benefit from DDI Kenya's work | 1200 x 1500 |  |
 | `support-impact-1.jpg` | A supported activity in progress | 1600 x 1200 |  |
 | `support-impact-2.jpg` | A participant whose story can be told | 1600 x 1200 |  |

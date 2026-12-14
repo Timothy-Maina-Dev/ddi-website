@@ -49,7 +49,7 @@ export const imageSlots: Record<string, Slot> = {
   "home-hero": slot("Home", "Welcoming photo of people in dialogue", 1600, 1600),
   "home-hero-2": slot("Home", "Close-up of someone speaking or listening", 1000, 1000),
   "home-hero-3": slot("Home", "Community or outdoor activity", 1000, 1000),
-  "home-about": slot("Home", "The institute's team or a session in progress", 1600, 1200, groupPhotoAlt),
+  "home-about": slot("Home", "The DDI Kenya team or a session in progress", 1600, 1200, groupPhotoAlt),
   "home-services": slot("Home", "A facilitator leading a group", 1200, 1500),
   ...Object.fromEntries(
     ["A speaker", "A group circle", "Outdoors together", "Hands or detail shot", "Smiling participants"].map((b, i) => [
@@ -58,7 +58,7 @@ export const imageSlots: Record<string, Slot> = {
     ]),
   ),
 
-  "about-hero": slot("About Us", "Wide photo of the whole institute community", 2400, 1200),
+  "about-hero": slot("About Us", "Wide photo of the whole DDI Kenya community", 2400, 1200),
   "about-who": slot("About Us", "The team together", 1200, 1500),
   "about-history-1": slot("About Us", "Early days or founding moment", 1600, 1200),
   "about-history-2": slot("About Us", "An early workshop or event", 1200, 1200),
@@ -121,7 +121,7 @@ export const imageSlots: Record<string, Slot> = {
   "involved-collaborate": slot("Get Involved", "Two organisations planning together", 1500, 1000),
   "involved-join": slot("Get Involved", "An outdoor or community activity", 1500, 1000),
 
-  "support-hero": slot("Donate / Support", "People who benefit from the institute's work", 1200, 1500),
+  "support-hero": slot("Donate / Support", "People who benefit from DDI Kenya's work", 1200, 1500),
   "support-impact-1": slot("Donate / Support", "A supported activity in progress", 1600, 1200),
   "support-impact-2": slot("Donate / Support", "A participant whose story can be told", 1600, 1200),
 };

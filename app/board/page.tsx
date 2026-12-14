@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function Board() {
   return (
     <>
-      <PageHeader title="Board of directors" intro="The people who lead the institute, and the role each of them plays." image="board-hero" />
+      <PageHeader title="Board of directors" intro="The people who lead DDI Kenya, and the role each of them plays." image="board-hero" />
       <section className="section wrap">
         <h2 className="sr-only">Board members</h2>
         <ul className="grid gap-x-10 gap-y-14 lg:grid-cols-2">

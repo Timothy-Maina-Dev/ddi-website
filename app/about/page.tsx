@@ -16,7 +16,7 @@ export default function About() {
     <>
       <PageHeader
         title="About us"
-        intro="Who we are, why the institute exists, and the philosophy and values that guide our work."
+        intro="Who we are, why DDI Kenya exists, and the philosophy and values that guide our work."
         image="about-hero"
       />
 
@@ -36,7 +36,7 @@ export default function About() {
       <section className="section bg-paper">
         <div className="wrap">
           <h2 className="h2">Our history and background</h2>
-          <TextSlot className="mt-6 max-w-3xl" need="founding year, founders, how the institute began, key milestones and any affiliation" />
+          <TextSlot className="mt-6 max-w-3xl" need="founding year, founders, how DDI Kenya began, key milestones and any affiliation" />
           <div className="mt-10 grid gap-5 sm:grid-cols-[1.6fr_1fr]">
             <ImageSlot id="about-history-1" sizes="(min-width: 640px) 60vw, 100vw" className="aspect-[4/3] sm:aspect-auto sm:h-[26rem]" />
             <ImageSlot id="about-history-2" sizes="(min-width: 640px) 40vw, 100vw" className="aspect-[4/3] sm:aspect-auto sm:h-[26rem]" />
