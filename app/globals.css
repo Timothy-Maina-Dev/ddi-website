@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "../styles/variables.css";
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-green;
+    text-wrap: balance;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-blue);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-gold);
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[84rem] px-5 sm:px-8 lg:px-12;
+  }
+  .section {
+    @apply py-16 md:py-24;
+  }
+  .h1 {
+    @apply font-display text-[2.5rem] font-bold sm:text-5xl lg:text-6xl;
+  }
+  .h2 {
+    @apply font-display text-3xl font-bold md:text-[2.75rem];
+  }
+  .h3 {
+    @apply font-display text-xl font-semibold md:text-2xl;
+  }
+  .lead {
+    @apply max-w-[58ch] text-lg text-muted md:text-xl md:leading-relaxed;
+  }
+  .text-link {
+    @apply font-semibold text-green underline decoration-gold decoration-2 underline-offset-[6px] transition-colors hover:text-blue;
+  }
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-brand px-6 py-3 font-semibold whitespace-nowrap transition-[background-color,transform] active:translate-y-px;
+  }
+  .btn--green {
+    @apply bg-green text-cream hover:bg-green-deep;
+  }
+  .btn--gold {
+    @apply bg-gold text-ink hover:bg-[#d4ad6c];
+  }
+  .btn--line {
+    @apply border-2 border-green text-green hover:bg-green hover:text-cream;
+  }
+  .chevrons {
+    height: 28px;
+    background: url("/patterns/chevron.svg") repeat-x center / 56px 28px;
+  }
+  .field {
+    @apply w-full rounded-brand border border-muted bg-white px-4 py-3 text-ink aria-invalid:border-danger;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  /* The three opening photos settle in one after another */
+  .rise {
+    animation: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--i, 0) * 110ms);
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  }
+}

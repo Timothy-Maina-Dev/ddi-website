@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+.vercel/
+.DS_Store
+npm-debug.log*
+
+# Client source files: kept on disk, not in the repo (web versions live in public/)
+/Logos/
+/DDI Logo.jpeg
+/DDI_Kenya_Website_Layout.pdf
