@@ -12,10 +12,20 @@ export function EventDetail({ event: e }: { event: SiteEvent }) {
     { label: "Hosted by", value: e.host },
     {
       label: "Facilitated by",
-      value: e.facilitator && (
-        <Link href={`/board#${e.facilitator.boardSlug}`} className="text-link">
-          {e.facilitator.name}
-        </Link>
+      value: e.facilitators && (
+        <ul>
+          {e.facilitators.map((f) => (
+            <li key={f.name}>
+              {f.boardSlug ? (
+                <Link href={`/board#${f.boardSlug}`} className="text-link">
+                  {f.name}
+                </Link>
+              ) : (
+                f.name
+              )}
+            </li>
+          ))}
+        </ul>
       ),
     },
   ].filter((f) => f.value);

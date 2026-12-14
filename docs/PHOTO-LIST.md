@@ -28,7 +28,7 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `about-who.jpg` | The team together | 1200 x 1500 |  |
 | `about-history-1.jpg` | Early days or founding moment | 1600 x 1200 |  |
 | `about-history-2.jpg` | An early workshop or event | 1200 x 1200 |  |
-| `about-philosophy.jpg` | People sitting in a circle, deep in discussion | 1600 x 1200 |  |
+| `about-philosophy.jpg` | People sitting in a circle, deep in discussion | 1600 x 1200 | Yes |
 | `about-values-1.jpg` | Inclusion: a diverse group together | 1200 x 1500 |  |
 | `about-values-2.jpg` | Two people in conversation | 1200 x 1500 |  |
 
@@ -102,6 +102,9 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 | `news-3.jpg` | Photo for news story 3 | 1500 x 1000 |  |
 | `event-1.jpg` | Photo or poster for upcoming event 1 | 1200 x 1200 |  |
 | `event-2.jpg` | Photo or poster for upcoming event 2 | 1200 x 1200 |  |
+| `event-dreamers-path.jpg` | Poster: Fulfilling Dreamer's Path | 862 x 1280 | Yes |
+| `event-dreamers-path-1.jpg` | People taking part: Fulfilling Dreamer's Path | 1600 x 1200 |  |
+| `event-dreamers-path-2.jpg` | The room, screen or facilitator: Fulfilling Dreamer's Path | 1600 x 1200 |  |
 | `event-sleeping-warriors.jpg` | Poster: Sleeping Warriors | 717 x 1080 | Yes |
 | `event-sleeping-warriors-1.jpg` | People taking part: Sleeping Warriors | 1600 x 1200 |  |
 | `event-sleeping-warriors-2.jpg` | The room, screen or facilitator: Sleeping Warriors | 1600 x 1200 |  |
@@ -123,15 +126,15 @@ Sizes are the ideal width x height in pixels. Larger originals are fine.
 
 | File name | What it shows | Size | Supplied |
 |---|---|---|---|
-| `gallery-01.jpg` | Community dialogue session | 1600 x 1200 |  |
-| `gallery-02.jpg` | Participants listening in a circle | 1600 x 2000 |  |
+| `gallery-01.jpg` | Community dialogue session | 1600 x 1200 | Yes |
+| `gallery-02.jpg` | Participants listening in a circle | 1600 x 1200 | Yes |
 | `gallery-03.jpg` | Outdoor seminar or hike | 1600 x 1600 |  |
-| `gallery-04.jpg` | Training workshop | 1600 x 1200 |  |
+| `gallery-04.jpg` | Training workshop | 1600 x 1200 | Yes |
 | `gallery-05.jpg` | Youth activity | 1600 x 1200 |  |
 | `gallery-06.jpg` | Facilitator at work | 1600 x 2000 |  |
 | `gallery-07.jpg` | Group photo after a session | 1600 x 1600 | Yes |
 | `gallery-08.jpg` | Nature and landscape from a retreat | 1600 x 1200 |  |
-| `gallery-09.jpg` | People in conversation | 1600 x 1200 |  |
+| `gallery-09.jpg` | People in conversation | 1600 x 1200 | Yes |
 | `gallery-10.jpg` | Diploma programme in class | 1600 x 2000 |  |
 | `gallery-11.jpg` | Community members sharing a meal or break | 1600 x 1600 |  |
 | `gallery-12.jpg` | Celebration or certificate ceremony | 1600 x 1200 |  |

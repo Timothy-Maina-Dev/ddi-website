@@ -29,19 +29,20 @@ const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
 
 const groupPhotoAlt = "Group photo of smiling participants, standing and sitting together in a meeting room";
 
-const galleryBriefs = [
-  "Community dialogue session",
-  "Participants listening in a circle",
-  "Outdoor seminar or hike",
-  "Training workshop",
-  "Youth activity",
-  "Facilitator at work",
-  "Group photo after a session",
-  "Nature and landscape from a retreat",
-  "People in conversation",
-  "Diploma programme in class",
-  "Community members sharing a meal or break",
-  "Celebration or certificate ceremony",
+/** In page order: what the photo should show, its height at 1600 wide, and alt text once the photo is in */
+const galleryPhotos: [brief: string, height: number, alt?: string][] = [
+  ["Community dialogue session", 1200, "Participants seated along one side of a circle, some taking notes and some smiling"],
+  ["Participants listening in a circle", 1200, "A large circle of seated participants listening as one person speaks"],
+  ["Outdoor seminar or hike", 1600],
+  ["Training workshop", 1200, "Participants sitting in a half circle of chairs in a meeting room"],
+  ["Youth activity", 1200],
+  ["Facilitator at work", 2000],
+  ["Group photo after a session", 1600, groupPhotoAlt],
+  ["Nature and landscape from a retreat", 1200],
+  ["People in conversation", 1200, "One person speaks with open hands to others standing in the middle of the room"],
+  ["Diploma programme in class", 2000],
+  ["Community members sharing a meal or break", 1600],
+  ["Celebration or certificate ceremony", 1200],
 ];
 
 export const imageSlots: Record<string, Slot> = {
@@ -61,7 +62,7 @@ export const imageSlots: Record<string, Slot> = {
   "about-who": slot("About Us", "The team together", 1200, 1500),
   "about-history-1": slot("About Us", "Early days or founding moment", 1600, 1200),
   "about-history-2": slot("About Us", "An early workshop or event", 1200, 1200),
-  "about-philosophy": slot("About Us", "People sitting in a circle, deep in discussion", 1600, 1200),
+  "about-philosophy": slot("About Us", "People sitting in a circle, deep in discussion", 1600, 1200, "Participants sitting in a wide circle, listening to each other"),
   "about-values-1": slot("About Us", "Inclusion: a diverse group together", 1200, 1500),
   "about-values-2": slot("About Us", "Two people in conversation", 1200, 1500),
 
@@ -101,9 +102,9 @@ export const imageSlots: Record<string, Slot> = {
   ...Object.fromEntries(range(4).map((n) => [`resource-${n}`, slot("Resources", `Cover of publication ${n}`, 900, 1200)])),
 
   ...Object.fromEntries(
-    galleryBriefs.map((b, i) => [
+    galleryPhotos.map(([brief, height, alt], i) => [
       `gallery-${String(i + 1).padStart(2, "0")}`,
-      slot("Gallery", b, 1600, [1200, 2000, 1600, 1200][i % 4] ?? 1200, b === "Group photo after a session" ? groupPhotoAlt : undefined),
+      slot("Gallery", brief, 1600, height, alt),
     ]),
   ),
   ...Object.fromEntries(range(2).map((n) => [`video-${n}`, slot("Gallery", `Still image for video ${n}`, 1600, 900)])),
